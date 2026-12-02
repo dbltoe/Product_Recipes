@@ -82,7 +82,7 @@ return [
         . 'Managed from Extras > Recipes. No template edits.'
         . $prLinks,
     // plugin_control.author is varchar(64).
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Plugins Library's Plugin ID, a bare integer; 0 until the Library assigns one.
     'pluginId' => 0,
     'zcVersions' => ['v158', 'v200', 'v201', 'v210', 'v220', 'v221', 'v222', 'v223', 'v230', 'v300'],
