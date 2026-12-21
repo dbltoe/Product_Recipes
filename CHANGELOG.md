@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 (2026-12-20)
+
+Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+
+- The author name is now myZenCartZone.com (dbltoe), in Plugin Manager and in the README.
+- The manifest now carries the plugin's Plugins Library ID, so Plugin Manager can show when a newer version is available.
+- No change to how the plugin works.
+
+To upgrade, upload the `v1.0.1` folder beside the old one under `zc_plugins/ProductRecipes/`, click **Upgrade** in Plugin Manager, then delete the old folder. Recipes, cooking methods and settings are kept.
+
 ## 1.0.0 (2026-11-17)
 
 First release.

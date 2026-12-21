@@ -1,6 +1,6 @@
 # Installing Product Recipes
 
-1. Upload `zc_plugins/ProductRecipes/` from the package so it lands at `<store root>/zc_plugins/ProductRecipes/v1.0.0/`. Nothing goes anywhere else.
+1. Upload `zc_plugins/ProductRecipes/` from the package so it lands at `<store root>/zc_plugins/ProductRecipes/v1.0.1/`. Nothing goes anywhere else.
 2. Admin → **Modules → Plugin Manager** → **Product Recipes** → **Install**.
 3. **Extras → Recipes → New Recipe**.
 

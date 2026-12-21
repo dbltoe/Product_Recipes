@@ -1,6 +1,6 @@
 # Product Recipes
 
-Version 1.0.0 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Recipes that sell the ingredients you stock.
 
@@ -39,7 +39,7 @@ A product that's turned off shows as plain text. If you delete a product in **Ca
 
 ## Installing
 
-1. Upload the `zc_plugins/ProductRecipes/` directory from the package to your store, so that it lands at `<store root>/zc_plugins/ProductRecipes/v1.0.0/`. Nothing goes anywhere else.
+1. Upload the `zc_plugins/ProductRecipes/` directory from the package to your store, so that it lands at `<store root>/zc_plugins/ProductRecipes/v1.0.1/`. Nothing goes anywhere else.
 2. In your admin, go to **Modules → Plugin Manager**, select **Product Recipes** and click **Install**.
 3. Go to **Extras → Recipes** and click **New Recipe**.
 
@@ -112,7 +112,7 @@ After saving, each linked row shows which product it points to, and warns if the
 
 Every storefront file can be overridden from your own template, the usual Zen Cart way. Copy the file from the plugin to the same place under your template and edit the copy:
 
-| File in `zc_plugins/ProductRecipes/v1.0.0/catalog/includes/` | Copy to `includes/` |
+| File in `zc_plugins/ProductRecipes/v1.0.1/catalog/includes/` | Copy to `includes/` |
 |---|---|
 | `templates/default/templates/tpl_recipes_default.php` | `templates/<your template>/templates/` |
 | `templates/default/templates/tpl_modules_product_recipes_listing.php` | `templates/<your template>/templates/` |

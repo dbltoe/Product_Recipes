@@ -2,7 +2,7 @@
 
 ## Template files
 
-Copy any of these from `zc_plugins/ProductRecipes/v1.0.0/catalog/includes/templates/default/` to the same subfolder of `includes/templates/<your template>/` and edit the copy. Zen Cart uses your template's copy first.
+Copy any of these from `zc_plugins/ProductRecipes/v1.0.1/catalog/includes/templates/default/` to the same subfolder of `includes/templates/<your template>/` and edit the copy. Zen Cart uses your template's copy first.
 
 | File | What it draws |
 |---|---|
