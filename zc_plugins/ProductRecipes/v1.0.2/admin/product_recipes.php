@@ -255,7 +255,7 @@ if ($prView === 'list') {
         <a class="btn btn-default" href="<?php echo $prUrl('action=methods'); ?>"><?php echo $prH(TEXT_PR_BUTTON_METHODS); ?></a>
         <?php echo zen_draw_form('prSearch', FILENAME_PRODUCT_RECIPES, '', 'get'); ?>
             <label for="prQ"><?php echo $prH(TEXT_PR_SEARCH_LABEL); ?></label>
-            <input type="text" id="prQ" name="q" value="<?php echo $prH($prSearch); ?>">
+            <input type="text" id="prQ" name="q" value="<?php echo htmlspecialchars((string)$prSearch, ENT_QUOTES, $prCharset); ?>">
             <label for="prM"><?php echo $prH(TEXT_PR_FILTER_METHOD); ?></label>
             <select id="prM" name="m">
                 <option value="0"><?php echo $prH(TEXT_PR_FILTER_ALL); ?></option>
@@ -434,7 +434,7 @@ if ($prView === 'form') {
 
         <div class="pr-toolbar">
             <strong><?php echo $prH(TEXT_PR_FIND_HEADING); ?>:</strong>
-            <input type="text" name="rp_find_q" value="<?php echo $prH(is_string($_POST['rp_find_q'] ?? null) ? $_POST['rp_find_q'] : ''); ?>">
+            <input type="text" name="rp_find_q" value="<?php echo htmlspecialchars(is_string($_POST['rp_find_q'] ?? null) ? $_POST['rp_find_q'] : '', ENT_QUOTES, $prCharset); ?>">
             <button type="submit" name="rp_find" value="1" class="btn btn-default"><?php echo $prH(TEXT_PR_BUTTON_FIND); ?></button>
         </div>
         <?php if ($prFindResults !== null) { ?>

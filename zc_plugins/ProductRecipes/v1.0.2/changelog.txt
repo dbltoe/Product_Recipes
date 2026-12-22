@@ -1,5 +1,11 @@
 Product Recipes changelog
 
+v1.0.2 (2026-12-22)
+- In Extras > Recipes, the recipe search box and the ingredient product search box now escape their values with PHP's own htmlspecialchars() call, written out where each value is printed. They were already escaped, through the page's helper; the output is the same, character for character. The Plugins Library's scan doesn't follow the helper and listed the two lines.
+- No change to how the plugin works.
+- To upgrade, upload the v1.0.2 folder beside the old one under zc_plugins/ProductRecipes/, click
+  Upgrade in Plugin Manager, then delete the old folder. Recipes, cooking methods and settings are kept.
+
 v1.0.1 (2026-12-20)
 - Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
 - The author name is now myZenCartZone.com (dbltoe), in Plugin Manager and in the README.

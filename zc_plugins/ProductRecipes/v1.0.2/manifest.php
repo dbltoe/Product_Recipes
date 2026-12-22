@@ -73,7 +73,7 @@ $prLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.1',
+    'pluginVersion' => 'v1.0.2',
     'pluginName' => 'Product Recipes',
     'pluginDescription' =>
         'Publish recipes that use the products you sell. Each ingredient can link to a product, '
